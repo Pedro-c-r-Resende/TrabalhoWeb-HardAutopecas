@@ -1,0 +1,187 @@
+
+        /* Main Content */
+        .main-content {
+            padding-top: 64px;
+        }
+
+        /* Header */
+        .header {
+            padding: 3rem 1rem;
+            background: linear-gradient(to right, #111827, #000000);
+        }
+
+        .header-container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .page-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .pagina-titulo .gradient-text {
+            background: linear-gradient(to right, #ef4444, #eab308);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .pagina-descricao {
+            font-size: 1.25rem;
+            color: #d1d5db;
+        }
+
+        /* Section Headers */
+        .section {
+            padding: 3rem 1rem;
+        }
+
+        .section.bg-gray {
+            background-color: #111827;
+        }
+
+        .section-container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .section-icon {
+            width: 24px;
+            height: 24px;
+            margin-right: 0.75rem;
+        }
+
+        .section-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.875rem;
+            font-weight: 700;
+        }
+
+        /* Cards */
+        .card {
+            background-color: #111827;
+            border: 1px solid rgba(220, 38, 38, 0.2);
+            border-radius: 0.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            border-color: rgba(220, 38, 38, 0.5);
+        }
+
+        .card.bg-black {
+            background-color: #000000;
+        }
+
+        .card.gradient-border {
+            background: linear-gradient(to right, rgba(220, 38, 38, 0.2), rgba(234, 179, 8, 0.2));
+            border: 1px solid rgba(220, 38, 38, 0.3);
+        }
+
+        .card-content {
+            padding: 1.5rem;
+        }
+
+        .card-header {
+            padding: 1.5rem 1.5rem 0.75rem;
+        }
+
+        .card-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 0.5rem;
+        }
+
+        .card-subtitle {
+            color: #9ca3af;
+        }
+
+        /* DIVISÃO */
+        .section {
+            padding: 2rem 1rem;
+        }
+
+        .section-container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+        /*----INICIO DA TABELA-----*/
+        .tabela-card {
+            background-color: #111827;
+            border: 1px solid rgba(220, 38, 38, 0.2);
+            border-radius: 0.5rem;
+        }
+        .tabela-header {
+            padding: 1.5rem;
+            border-bottom: 1px solid rgba(75, 85, 99, 0.3);
+        }
+
+        .tabela-titulo {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+        }
+        .tabela-subtitulo {
+            color: #9ca3af;
+        }
+
+        .tabela-container {
+            overflow-x: auto;
+        }
+        .estoque-tabela {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        /*------Cores da tabela----*/
+        .estoque-tabela th {
+            background: #8d5624;
+            border: 1px solid #6b7280;
+            padding: 1rem;
+            color: #ffffff;
+            font-weight: 600;
+            text-align: center;
+        }
+        .estoque-tabela td {
+            border: 1px solid #6b7280;
+            padding: 0.75rem;
+            text-align: center;
+        }
+
+        /* STATUS DOS PRODUTOS */
+        .status-disponivel {
+            background: rgba(34, 197, 94, 0.5);
+            color: white;
+            font-weight: 600;
+        }
+        .status-baixo {
+            background: rgba(250, 204, 21, 0.5);
+            color: white;
+            font-weight: 600;
+        }
+        .status-esgotado {
+            background: rgba(239, 68, 68, 0.5);
+            color: white;
+            font-weight: 600;
+        }
+        .celula-azul { background: rgba(31, 41, 55, 0.6); color: #d1d5db; }
+        .cell-gray-700 { background: rgba(55, 65, 81, 0.6); color: #f3f4f6; }
+        .cell-gray-900 { background: rgba(17, 24, 39, 0.6); color: #d1d5db; }
+        .celula-cinza{ background: rgba(39, 39, 42, 0.6); color: #d4d4d8; }
+        .gradient-cinza {
+            background: linear-gradient(to right, rgba(31, 41, 55, 0.6), rgba(38, 38, 38, 0.6), rgba(39, 39, 42, 0.6));
+            color: #d1d5db;
+        }
+
+        

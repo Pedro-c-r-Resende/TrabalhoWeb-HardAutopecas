@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HARD AUTO PEÇAS - Controle de Estoque</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./Arquivos_CSS/estoque.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+ <!-----------------Barra de Navegação-------------->
+    <nav class="nav-bar">
+        <div class="nav-container">
+            <div class="nav-conteudo">
+                <!-- Logo -->
+                <div class="nav-logo">
+                    <a href="#" class="logo-link">
+                        <div class="logo-icon">
+                            <span class="logo">H</span>
+                        </div>
+                        <span class="nome-empresa">HARD AUTO PEÇAS</span>
+                    </a>
+                </div>
+
+                <!-----------------MENU DE NAVEGAÇÃO -------------->
+                 <div class="nav-menu">
+                    <a href="home.html" class="nav-link active">Home</a>
+                    <a href="produtos.html" class="nav-link">Produtos</a>
+                    <a href="briefing-wireframes.html" class="nav-link">Empresa</a>
+                    <a href="estoque.html" class="nav-link">Estoque</a>
+                    <a href="contato.html" class="nav-link">Contato</a>
+                    <a href="faq.html" class="nav-link">FAQ</a>
+                </div>
+
+
+                <!-----------------TELEFONE DE CONTATO -------------->
+                <div class="nav-contato">
+                    <div class="info-contato">
+                        <span class="telefone-icone">📞</span>
+                        <span class="numero-telefone">(11) 99999-9999</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- INICIO DA PAGINA -->
+    <div class="main-content">
+        <section class="header">
+            <div class="header-container">
+                <h1 class="pagina-titulo">
+                    CONTROLE DE
+                    <span class="gradient-text">ESTOQUE</span>
+                </h1>
+                <p class="pagina-descricao">
+                    Gestão completa do inventário de autopeças e acessórios
+                </p>
+            </div>
+        </section>
+        <!-- INICIO TABELA  -->
+        <section class="section">
+            <div class="section-container">
+                <div class="tabela-card">
+                    <div class="tabela-header">
+                        <h2 class="tabela-titulo">
+                            Tabela de Controle de Estoque
+                        </h2>
+                        <p class="tabela-subtitulo">
+                            Tabela acadêmica: 5 colunas x 15 linhas com mesclagens e cores diferenciadas
+                        </p>
+                    </div>
+                    
+                    <div class="tabela-container">
+                        <table class="estoque-tabela">
+                            <thead>
+                                <tr>
+                                    <th>Código</th>
+                                    <th>Produto</th>
+                                    <th>Categoria</th>
+                                    <th>Quantidade</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Linha 1 -->
+                                <tr>
+                                    <td class="celula-cinza">MT001</td>
+                                    <td class="gradient-cinza">Filtro de óleo</td>
+                                    <td rowspan="3" class="cell-gray-700" style="vertical-align: middle; font-weight: 600;">MOTOR</td>
+                                    <td class="cell-zinc-800">45</td>
+                                    <td class="status-disponivel">DISPONÍVEL</td>
+                                </tr>
+                                
+                                <!-- Linha 2 -->
+                                <tr>
+                                    <td class="celula-cinza">MT002</td>
+                                    <td class="gradient-cinza">Filtro de ar</td>
+                                    <td class="cell-zinc-800">23</td>
+                                    <td class="status-disponivel">DISPONÍVEL</td>
+                                </tr>
+                                
+                                <!-- Linha 3 -->
+                                <tr>
+                                    <td class="celula-cinza">MT003</td>
+                                    <td class="gradient-cinza">Bateria automotiva</td>
+                                    <td class="cell-zinc-800">8</td>
+                                    <td class="status-baixo">BAIXO</td>
+                                </tr>
+                                
+                                <!-- Linha 4 -->
+                                <tr>
+                                    <td class="celula-cinza">FR001</td>
+                                    <td class="gradient-cinza">Pastilha de freio</td>
+                                    <td rowspan="2" class="cell-gray-700" style="vertical-align: middle; font-weight: 600;">FREIOS</td>
+                                    <td class="cell-zinc-800">67</td>
+                                    <td class="status-disponivel">DISPONÍVEL</td>
+                                </tr>
+                                
+                                <!-- Linha 5 -->
+                                <tr>
+                                    <td class="celula-cinza">FR002</td>
+                                    <td class="gradient-cinza">Disco de freio</td>
+                                    <td class="cell-zinc-800">12</td>
+                                    <td class="status-disponivel">DISPONÍVEL</td>
+                                </tr>
+                                
+                                <!-- Linha 6 -->
+                                <tr>
+                                    <td class="celula-cinza">SP001</td>
+                                    <td colspan="2" class="gradient-cinza" style="font-weight: 600;">AMORTECEDOR DIANTEIRO - SUSPENSÃO</td>
+                                    <td class="cell-zinc-800">34</td>
+                                    <td class="status-disponivel">DISPONÍVEL</td>
+                                </tr>
+                                
+                                <!-- Linha 7 -->
+                                <tr>
+                                    <td class="celula-cinza">SP002</td>
+                                    <td class="gradient-cinza">Bucha de Suspensão</td>
+                                    <td class="cell-gray-700">SUSPENSÃO</td>
+                                    <td class="ccell-zinc-800">19</td>
+                                    <td class="status-disponivel">DISPONÍVEL</td>
+                                </tr>
+                                
+                                <!-- Linha 8 -->
+                                <tr>
+                                    <td class="celula-cinza">EL001</td>
+                                    <td class="gradient-cinza">Farol dianteiro</td>
+                                    <td rowspan="3" class="cell-gray-700" style="vertical-align: middle; font-weight: 600;">ELÉTRICO</td>
+                                    <td class="cell-zinc-800">15</td>
+                                    <td class="status-disponivel">DISPONÍVEL</td>
+                                </tr>
+                                
+                                <!-- Linha 9 -->
+                                <tr>
+                                    <td class="celula-cinza">EL002</td>
+                                    <td class="gradient-cinza">Lanterna traseira</td>
+                                    <td class="cell-zinc-800">7</td>
+                                    <td class="status-baixo">BAIXO</td>
+                                </tr>
+                                
+                                <!-- Linha 10 -->
+                                <tr>
+                                    <td class="celula-cinza">EL003</td>
+                                    <td class="gradient-cinza">Alternador</td>
+                                    <td class="cell-zinc-800">3</td>
+                                    <td class="status-baixo">BAIXO</td>
+                                </tr>
+                                
+                                <!-- Linha 11 -->
+                                <tr>
+                                    <td class="celula-cinza">CR001</td>
+                                    <td colspan="3" class="gradient-cinza" style="font-weight: 600;">PARA-CHOQUE DIANTEIRO - CARROCERIA - UNIDADES: 0</td>
+                                    <td class="status-esgotado">ESGOTADO</td>
+                                </tr>
+                                
+                                <!-- Linha 12 -->
+                                <tr>
+                                    <td class="celula-cinza">CR002</td>
+                                    <td class="gradient-cinza">Retrovisor interno</td>
+                                    <td class="cell-gray-700">CARROCERIA</td>
+                                    <td class="cell-zinc-800">28</td>
+                                    <td class="status-disponivel">DISPONÍVEL</td>
+                                </tr>
+                                
+                                <!-- Linha 13 -->
+                                <tr>
+                                    <td class="celula-cinza">AC001</td>
+                                    <td class="gradient-cinza">Volante Esportivo</td>
+                                    <td rowspan="2" class="cell-gray-700" style="vertical-align: middle; font-weight: 600;">ACESSÓRIOS</td>
+                                    <td class="cell-zinc-800">56</td>
+                                    <td class="status-disponivel">DISPONÍVEL</td>
+                                </tr>
+                                
+                                <!-- Linha 14 -->
+                                <tr>
+                                    <td class="celula-cinza">AC002</td>
+                                    <td class="gradient-cinza">Calota</td>
+                                    <td class="cell-zinc-800">22</td>
+                                    <td class="status-disponivel">DISPONÍVEL</td>
+                                </tr>
+                                
+                                <!-- Linha 15 -->
+                                <tr>
+                                    <td class="celula-cinza">AC003</td>
+                                    <td colspan="2" class="gradient-cinza" style="font-weight: 600;">TAPETE AUTOMOTIVO -  ACESSÓRIOS -  UNIDADES: 0</td>
+                                    <td class="cell-zinc-800">0</td>
+                                    <td class="status-esgotado">ESGOTADO</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+<!---------------------------------------FOOTER INICIO---------------------------------------------->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-conteudo">
+                <!-- Info HARD AUTOPEÇAS -->
+                <div class="footer-parte">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <span class="logo-text">H</span>
+                        </div>
+                        <span class="company-name">HARD AUTO PEÇAS</span>
+                    </div>
+                    <p class="footer-descricao">
+                        Especializada em peças e acessórios automotivos nacionais e importados.
+                        Qualidade e confiança há mais de 20 anos.
+                    </p>
+                </div>
+
+                <!-----------------INFO CONTATO---------------------->
+                <div class="footer-parte">
+                    <h3 class="footer-titulo">Contato</h3>
+                    <div class="contato">
+                        <div class="contato-item">
+                            <span class="contact-icon">📍</span>
+                            <span class="contato-texto">Rua das Peças, 123 - Vila Automotiva<br>São Paulo - SP,
+                                01234-567</span>
+                        </div>
+                        <div class="contato-item">
+                            <span class="contact-icon">📞</span>
+                            <span class="contato-texto">(11) 99999-9999</span>
+                        </div>
+                        <div class="contato-item">
+                            <span class="contact-icon">✉️</span>
+                            <span class="contato-texto">contato@hardautopecas.com.br</span>
+                        </div>
+                        <div class="contato-item">
+                            <span class="contact-icon">🕐</span>
+                            <span class="contato-texto ">Seg-Sex: 8h às 18h<br>Sáb: 8h às 12h</span>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <!-----------------PARCEIROS---------------------->
+                <div class="footer-parte">
+                    <h3 class="footer-titulo">Parceiros</h3>
+                    <div class="parceiro-grid">
+                        <a href="https://www.mercadolivre.com.br" class="link-parceiro">🛒 Mercado Livre</a>
+                        <a href="https://www.olx.com.br/autos-e-pecas/pecas-e-acessorios/estado-df" class="link-parceiro">🚗 OLX Autos</a>
+                        <a href="https://www.webmotors.com.br" class="link-parceiro">🔧 WebMotors</a>
+                        <a href="https://napista.com.br/busca/carro?utm_source=GoogleAds&utm_source=google&utm_medium=SearchModelos&utm_medium=cpc&utm_campaign=Generico&gclsrc=aw.ds&gad_source=1&gad_campaignid=20819234064&gclid=Cj0KCQjwxL7GBhDXARIsAGOcmIMiTNX5_Y9sCXPzBxYgcA-t6Yox0Jkq2XSKto5kVTsaxjTtnb724SkaAoGhEALw_wcB&pn=1" class="link-parceiro">🚙 Seminovos</a>
+                        <a href="https://www.kaizenautopecas.com.br/limpadores-de-parabrisa?gad_source=1&gad_campaignid=22979188982&gclid=Cj0KCQjwxL7GBhDXARIsAGOcmIMaqeSGBn7HEkdLwP0B9UG_5-qVl14FHhhGuxuaRWFt5pf3HXPaXW4aAkajEALw_wcB" class="link-parceiro">⚙️ AutoPeças</a>
+                        <a href="https://www.bosch.com.br" class="link-parceiro">🔩 Bosch</a>
+                        <a href="https://automotivo.ngkntk.com.br/?country=br&lang=pt" class="link-parceiro">⚡ NGK</a>
+                        <a href="https://www.bebpneus.com.br/?gad_source=1&gad_campaignid=22691364617&gclid=Cj0KCQjwxL7GBhDXARIsAGOcmIPneecSq6pMJoBA699Ea7_i8TPV_kLkvTLOM1rnme1yBSG4t-p613saAqwKEALw_wcB" class="link-parceiro">🛞 Continental</a>
+                        <a href="https://www.br.mahle.com/pt" class="link-parceiro">🔧 Mahle</a>
+                        <a href="https://realmecanica.com.br/web/?gad_source=1&gad_campaignid=21698081275&gclid=Cj0KCQjwxL7GBhDXARIsAGOcmINlvcGZiEX_NtKpbGTz4oUjop5Gl2TfGtl-ahwBDhRCSza6uWCtVFsaAqxhEALw_wcB" class="link-parceiro">⚙️ Federal Mogul</a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <!-----------------PARTICIPANTES---------------------->
+            <h2 class="titulo-participantes">CIÊNCIA DA COMPUTAÇÃO - PROGRAMAÇÃO WEB</h2>
+
+            <div class="participantes">
+                <div class="nomes">
+                    <p>Fernanda Sagae Hiramoto</p>
+                    <p>Maria Luiza Oliveira Magarão</p>
+                </div>
+                <div class="nomes">
+                    <p>Igor Cavalcante Rodrigues</p>
+                    <p>Nicolle Kalinne Sousa Lima</p>
+                </div>
+                <div class="nomes">
+                    <p>Isaac Linhares Silva</p>
+                    <p>Pedro Cerqueira Rosa de Resende</p>
+                </div>
+            </div>
+    </footer>
+</body>
+</html>

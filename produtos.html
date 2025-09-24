@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos - HARD AUTO PEÇAS</title>
+    <link rel="stylesheet" href="./Arquivos_CSS/estiloprodutos.css">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <body>
+    <!-----------------Barra de Navegação-------------->
+    <nav class="nav-bar">
+        <div class="nav-container">
+            <div class="nav-conteudo">
+                <!-- Logo -->
+                <div class="nav-logo">
+                    <a href="#" class="logo-link">
+                        <div class="logo-icon">
+                            <span class="logo">H</span>
+                        </div>
+                        <span class="nome-empresa">HARD AUTO PEÇAS</span>
+                    </a>
+                </div>
+
+                <!-----------------MENU DE NAVEGAÇÃO -------------->
+                <div class="nav-menu">
+                    <a href="home.html" class="nav-link active">Home</a>
+                    <a href="produtos.html" class="nav-link">Produtos</a>
+                    <a href="briefing-wireframes.html" class="nav-link">Empresa</a>
+                    <a href="estoque.html" class="nav-link">Estoque</a>
+                    <a href="contato.html" class="nav-link">Contato</a>
+                    <a href="faq.html" class="nav-link">FAQ</a>
+                </div>
+
+                <!-----------------TELEFONE DE CONTATO -------------->
+                <div class="nav-contato">
+                    <div class="info-contato">
+                        <span class="telefone-icone">📞</span>
+                        <span class="numero-telefone">(11) 99999-9999</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="page-container">
+        <!-- Products Hero -->
+        <section class="products-hero">
+            <div class="hero-overlay"></div>
+            <img src="./Imagens_Home/produto-banner.jpg"
+                alt="Auto Parts Warehouse" class="hero-bg-image" />
+
+            <div class="hero-content">
+                <div class="container">
+                    <div class="products-hero-content">
+                        <h1 class="products-hero-title">
+                            CATÁLOGO COMPLETO
+                            <span class="hero-title-highlight">DE PEÇAS</span>
+                        </h1>
+                        <p class="products-hero-description">
+                            Mais de 15.000 produtos em estoque. Encontre peças originais e alternativas para todos os
+                            tipos de veículos.
+                        </p>
+
+                        <div class="products-hero-stats">
+                            <div class="hero-stat">
+                                <span class="stat-number">15K+</span>
+                                <span class="stat-text">Produtos</span>
+                            </div>
+                            <div class="hero-stat">
+                                <span class="stat-number">500+</span>
+                                <span class="stat-text">Marcas</span>
+                            </div>
+                            <div class="hero-stat">
+                                <span class="stat-number">98%</span>
+                                <span class="stat-text">Disponibilidade</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-----------------BARRA DE PESQUISA-------------->
+        <section class="produtos-pesquisa">
+            <div class="container">
+                <div class="pesquisa-container">
+                    <div class="barra-pesquisa">
+                        <input type="text" placeholder="Buscar peças, códigos, marcas..." class="pesquisa-input">
+                        <button class="botao-pesquisa">
+                            <span class="icone-pesquisa">🔍</span>
+                        </button>
+                    </div>
+                </div>
+        </section>
+
+        <!-----------------LISTA DE PRODUTOS (3 COLUNAS E 9 LINHAS)-------------->
+        <section class="produtos">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Produtos em Destaque</h2>
+                    <p class="section-subtitle">Os mais procurados pelos nossos clientes</p>
+                </div>
+
+                <div class="produto-grid">
+                    <!-----------Produto 01-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Filtro_Oleo.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Filtro de Óleo</h3>
+                            <p class="produto-descricao">Essencial para manter o motor limpo e aumentar sua durabilidade, retendo impurezas do óleo lubrificante.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 35,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 02-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Filtro_Ar.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Filtro de Ar</h3>
+                            <p class="produto-descricao">Responsável por garantir que apenas ar limpo entre no motor, melhorando o desempenho e economia de combustível.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 45,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 03-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Bateria.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Bateria Automotiva</h3>
+                            <p class="produto-descricao">Fornece energia para partida e sistemas elétricos do carro, com longa durabilidade e alta performance.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 550,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 04-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Radiador.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Radiador</h3>
+                            <p class="produto-descricao">Mantém a temperatura do motor estável, evitando superaquecimentos e garantindo segurança ao veículo.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 480,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 05-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Amortecedor.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Amortecedor</h3>
+                            <p class="produto-descricao">Peça fundamental da suspensão, oferecendo estabilidade, conforto e segurança na direção.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 250,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 06-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Bomba_de_Combustivel.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Bomba de Combustível</h3>
+                            <p class="produto-descricao">Responsável por enviar combustível do tanque até o motor com a pressão correta.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 320,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 07-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/vela_igni.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Vela de Ignição</h3>
+                            <p class="produto-descricao">Garante a combustão eficiente do combustível, otimizando potência e economia.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 25,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 08-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Alternador.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Alternador</h3>
+                            <p class="produto-descricao">Recarrega a bateria e fornece energia elétrica para todos os sistemas do veículo.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 680,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 09-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Pastilha_Freio.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Pastilha de Freio</h3>
+                            <p class="produto-descricao">Proporciona frenagens seguras e eficazes, garantindo proteção ao condutor e ao veículo.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 120,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 10-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Farol.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Farol Dianteiro</h3>
+                            <p class="produto-descricao">Peça original, com iluminação potente e design que garante visibilidade e segurança noturna.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 380,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 11-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Correia_dentada.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Correia Dentada</h3>
+                            <p class="produto-descricao">Sincroniza o funcionamento do motor, evitando falhas e danos graves às peças internas.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 150,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 12-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Bucha_Suspensao.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Bucha de Suspensão</h3>
+                            <p class="produto-descricao">Reduz vibrações e ruídos, garantindo maior conforto ao dirigir.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 35,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 13-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Lanterna_Traseira.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Lanterna Traseira</h3>
+                            <p class="produto-descricao">Com design moderno e iluminação eficiente para sinalização e segurança.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 220,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 14-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Correia_Alternador.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Correia Alternador</h3>
+                            <p class="produto-descricao">Responsável pela transmissão de força do motor para o alternador e outros componentes.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 90,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 15-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Motor_Partida.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Motor de Partida</h3>
+                            <p class="produto-descricao">Com alta durabilidade, garante partidas rápidas e confiáveis em qualquer situação.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 480,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 16-------------->
+                     <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Disco_Freio.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Disco de Freio</h3>
+                            <p class="produto-descricao">Alta resistência, garantindo frenagens seguras e maior vida útil do sistema de freios.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 240,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 17-------------->
+                      <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Bico.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Bico Injetor</h3>
+                            <p class="produto-descricao">Garante a pulverização precisa do combustível para o melhor desempenho do motor.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 190,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 18-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Fluido_Radiador.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Fluido para Radiador</h3>
+                            <p class="produto-descricao">Protege contra corrosão, ferrugem e superaquecimento, aumentando a vida útil do sistema.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 35,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 19-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Retrovisor_Int.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Retrovisor Interno</h3>
+                            <p class="produto-descricao">Resistente, com ajuste prático e excelente visibilidade.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 70,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 20-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Retrovisor_Ex.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Retrovisor Externo</h3>
+                            <p class="produto-descricao">Com design original, proporciona ampla visão lateral e segurança na direção.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 180,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 21-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Banco.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Banco Automotivo</h3>
+                            <p class="produto-descricao">Estofado confortável, com acabamento durável e design ergonômico.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 680,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 22-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Embreagem.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Kit de Embreagem</h3>
+                            <p class="produto-descricao">Completo (platô, disco e rolamento), oferecendo engates suaves e maior durabilidade.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 480,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 23-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Rolamento_Roda.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Rolamento de Roda</h3>
+                            <p class="produto-descricao">Peça de alta resistência, essencial para rodagem silenciosa e segura.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 95,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 24-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Volante_esportivo.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Volante Espotivo</h3>
+                            <p class="produto-descricao">Design moderno, acabamento premium e maior firmeza ao dirigir.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 320,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 25-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Camara_Ar.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Câmara de Ar</h3>
+                            <p class="produto-descricao">Resistente e confiável, indicada para pneus de linha leve e utilitários.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 45,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 26-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Calota.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Calota</h3>
+                            <p class="produto-descricao">Design moderno para deixar o carro mais bonito e protegido.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 120,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-----------Produto 27-------------->
+                    <div class="produto-catalogo">
+                        <div class="produto-imagem-container">
+                            <img src="./Imagens_Produtos/Pneu.png" class="produto-imagem">
+                        </div>
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Pneu</h3>
+                            <p class="produto-descricao">Alta durabilidade, aderência e segurança em todas as condições de rodagem.</p>
+                            <br>
+                            <div class="produto-footer">
+                                <div class="preco">
+                                    <span class="preco-atual">R$ 320,00</span>
+                                </div>
+                                <button class="botao-comprar">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+       
+    <!---------------------------------------FOOTER INICIO---------------------------------------------->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-conteudo">
+                <!-- Info HARD AUTOPEÇAS -->
+                <div class="footer-parte">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <span class="logo-text">H</span>
+                        </div>
+                        <span class="company-name">HARD AUTO PEÇAS</span>
+                    </div>
+                    <p class="footer-descricao">
+                        Especializada em peças e acessórios automotivos nacionais e importados.
+                        Qualidade e confiança há mais de 20 anos.
+                    </p>
+                </div>
+
+                <!-----------------INFO CONTATO---------------------->
+                <div class="footer-parte">
+                    <h3 class="footer-titulo">Contato</h3>
+                    <div class="contato">
+                        <div class="contato-item">
+                            <span class="contact-icon">📍</span>
+                            <span class="contato-texto">Rua das Peças, 123 - Vila Automotiva<br>São Paulo - SP,
+                                01234-567</span>
+                        </div>
+                        <div class="contato-item">
+                            <span class="contact-icon">📞</span>
+                            <span class="contato-texto">(11) 99999-9999</span>
+                        </div>
+                        <div class="contato-item">
+                            <span class="contact-icon">✉️</span>
+                            <span class="contato-texto">contato@hardautopecas.com.br</span>
+                        </div>
+                        <div class="contato-item">
+                            <span class="contact-icon">🕐</span>
+                            <span class="contato-texto ">Seg-Sex: 8h às 18h<br>Sáb: 8h às 12h</span>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <!-----------------PARCEIROS---------------------->
+                <div class="footer-parte">
+                    <h3 class="footer-titulo">Parceiros</h3>
+                    <div class="parceiro-grid">
+                        <a href="https://www.mercadolivre.com.br" class="link-parceiro">🛒 Mercado Livre</a>
+                        <a href="https://www.olx.com.br/autos-e-pecas/pecas-e-acessorios/estado-df" class="link-parceiro">🚗 OLX Autos</a>
+                        <a href="https://www.webmotors.com.br" class="link-parceiro">🔧 WebMotors</a>
+                        <a href="https://napista.com.br/busca/carro?utm_source=GoogleAds&utm_source=google&utm_medium=SearchModelos&utm_medium=cpc&utm_campaign=Generico&gclsrc=aw.ds&gad_source=1&gad_campaignid=20819234064&gclid=Cj0KCQjwxL7GBhDXARIsAGOcmIMiTNX5_Y9sCXPzBxYgcA-t6Yox0Jkq2XSKto5kVTsaxjTtnb724SkaAoGhEALw_wcB&pn=1" class="link-parceiro">🚙 Seminovos</a>
+                        <a href="https://www.kaizenautopecas.com.br/limpadores-de-parabrisa?gad_source=1&gad_campaignid=22979188982&gclid=Cj0KCQjwxL7GBhDXARIsAGOcmIMaqeSGBn7HEkdLwP0B9UG_5-qVl14FHhhGuxuaRWFt5pf3HXPaXW4aAkajEALw_wcB" class="link-parceiro">⚙️ AutoPeças</a>
+                        <a href="https://www.bosch.com.br" class="link-parceiro">🔩 Bosch</a>
+                        <a href="https://automotivo.ngkntk.com.br/?country=br&lang=pt" class="link-parceiro">⚡ NGK</a>
+                        <a href="https://www.bebpneus.com.br/?gad_source=1&gad_campaignid=22691364617&gclid=Cj0KCQjwxL7GBhDXARIsAGOcmIPneecSq6pMJoBA699Ea7_i8TPV_kLkvTLOM1rnme1yBSG4t-p613saAqwKEALw_wcB" class="link-parceiro">🛞 Continental</a>
+                        <a href="https://www.br.mahle.com/pt" class="link-parceiro">🔧 Mahle</a>
+                        <a href="https://realmecanica.com.br/web/?gad_source=1&gad_campaignid=21698081275&gclid=Cj0KCQjwxL7GBhDXARIsAGOcmINlvcGZiEX_NtKpbGTz4oUjop5Gl2TfGtl-ahwBDhRCSza6uWCtVFsaAqxhEALw_wcB" class="link-parceiro">⚙️ Federal Mogul</a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <!-----------------PARTICIPANTES---------------------->
+            <h2 class="titulo-participantes">CIÊNCIA DA COMPUTAÇÃO - PROGRAMAÇÃO WEB</h2>
+
+            <div class="participantes">
+                <div class="nomes">
+                    <p>Fernanda Sagae Hiramoto</p>
+                    <p>Maria Luiza Oliveira Magarão</p>
+                </div>
+                <div class="nomes">
+                    <p>Igor Cavalcante Rodrigues</p>
+                    <p>Nicolle Kalinne Sousa Lima</p>
+                </div>
+                <div class="nomes">
+                    <p>Isaac Linhares Silva</p>
+                    <p>Pedro Cerqueira Rosa de Resende</p>
+                </div>
+            </div>
+    </footer>
+</body>
+
+</html>

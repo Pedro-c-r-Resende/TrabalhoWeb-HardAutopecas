@@ -1,0 +1,103 @@
+
+        /*-- Navegação Ancora--*/
+        .pagina-faq {
+            padding-top: 64px;
+        }
+
+        .page-title .gradient-text {
+            background: linear-gradient(to right, #ef4444, #eab308);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .pagina-ancora-container{
+            max-width: 1024px;
+            margin: 0 auto;
+        }
+
+        .ancora-titulo {
+            font-family: 'Poppins', sans-serif;
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .ancora-descricao {
+            color: #d1d5db;
+            margin-bottom: 1.5rem;
+        }
+
+        .ancora-container {
+            background-color: #111827;
+            padding: 1rem;
+            margin-bottom: 2rem;
+            border-radius: 5px;
+        }
+
+        .ancora-subtitulo {
+            font-size: 1.125rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .ancora-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0.5rem;
+        }
+
+        .botao-ancora {
+            display:grid;
+            text-align:center;
+            padding: 0.5rem;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.875rem;
+        }
+
+        .botao-ancora:hover {
+            background-color: #b91c1c;
+            border-radius: 5px;
+        }
+
+      
+        /*-- Navegação Respostas--*/
+        .faq-container {
+            max-width: 1024px;
+            margin: 0 auto;
+            padding: 0 1rem 3rem;
+            background-color: #111827;
+            padding: 1.5rem;
+            border-radius: 5px;
+        }
+
+        .faq {
+            margin-bottom: 3rem;
+        }
+
+        .faq-titulo {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .faq-conteudo {
+            color: #d1d5db;
+            margin-bottom: 1.5rem;
+            line-height: 1.7;
+        }
+
+        .divisoria {
+            border-top: 1px solid #374151;
+            padding-top: 1rem;
+        }
+
+        .botao-voltar {
+            display: inline-block;
+            background-color: #dc2626;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            font-size: 0.875rem;
+            border-radius: 5px;
+        }
+
+      
